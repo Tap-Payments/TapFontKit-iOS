@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "TapFontKit-iOS"
-  spec.version      = "0.0.12"
+  spec.version      = "0.0.13"
   spec.summary      = "A private usage kit to ease loading localized fonts throughout different Tap Kits."
 
   # This description is used to generate tags and improve search results.
@@ -105,7 +105,8 @@ Pod::Spec.new do |spec|
   #
 
   # spec.resource  = "icon.png"
-  spec.resources = "Sources/TapFontKit-iOS/TapFontKitResources/**/*.{ttf}"
+  # .txt: the font licences (OFL-*.txt), which the OFL requires to ship with the fonts.
+  spec.resources = "Sources/TapFontKit-iOS/TapFontKitResources/**/*.{ttf,txt}"
 
   # spec.preserve_paths = "FilesToSave", "MoreFilesToSave"
 

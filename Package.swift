@@ -28,7 +28,10 @@ let package = Package(
                         .copy("TapFontKitResources/Tajawal-ExtraLight.ttf"),
                         .copy("TapFontKitResources/Tajawal-Light.ttf"),
                         .copy("TapFontKitResources/Tajawal-Medium.ttf"),
-                        .copy("TapFontKitResources/Tajawal-Regular.ttf")]),
+                        .copy("TapFontKitResources/Tajawal-Regular.ttf"),
+                        // Font licences: the OFL requires them to ship with the fonts.
+                        .copy("TapFontKitResources/OFL-Lato.txt"),
+                        .copy("TapFontKitResources/OFL-Tajawal.txt")]),
         .testTarget(
             name: "TapFontKit-iOSTests",
             dependencies: ["TapFontKit-iOS"]),
